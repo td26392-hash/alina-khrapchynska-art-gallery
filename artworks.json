@@ -7,7 +7,9 @@
     "year": "2023",
     "hotelPrice": 4200,
     "galleryPrice": 3360,
-    "image": "01.webp"
+    "image": "01.webp",
+    "promotionPrice": 2850,
+    "promotionDiscount": 15
   },
   {
     "id": 2,
@@ -27,7 +29,9 @@
     "year": "2023",
     "hotelPrice": 3000,
     "galleryPrice": 2400,
-    "image": "03.webp"
+    "image": "03.webp",
+    "promotionPrice": 2040,
+    "promotionDiscount": 15
   },
   {
     "id": 4,
@@ -47,7 +51,9 @@
     "year": "2019",
     "hotelPrice": 2400,
     "galleryPrice": 1920,
-    "image": "05.webp"
+    "image": "05.webp",
+    "promotionPrice": 1630,
+    "promotionDiscount": 15
   },
   {
     "id": 6,
@@ -57,7 +63,9 @@
     "year": "2023",
     "hotelPrice": 1800,
     "galleryPrice": 1440,
-    "image": "06.webp"
+    "image": "06.webp",
+    "promotionPrice": 1150,
+    "promotionDiscount": 20
   },
   {
     "id": 7,
@@ -67,7 +75,9 @@
     "year": "2023",
     "hotelPrice": 3000,
     "galleryPrice": 2400,
-    "image": "07.webp"
+    "image": "07.webp",
+    "promotionPrice": 2040,
+    "promotionDiscount": 15
   },
   {
     "id": 8,
@@ -117,7 +127,9 @@
     "year": "2022",
     "hotelPrice": 1600,
     "galleryPrice": 1280,
-    "image": "12.webp"
+    "image": "12.webp",
+    "promotionPrice": 1020,
+    "promotionDiscount": 20
   },
   {
     "id": 13,
@@ -127,7 +139,9 @@
     "year": "2022",
     "hotelPrice": 1600,
     "galleryPrice": 1280,
-    "image": "13.webp"
+    "image": "13.webp",
+    "promotionPrice": 1020,
+    "promotionDiscount": 20
   },
   {
     "id": 14,
@@ -147,7 +161,9 @@
     "year": "2022",
     "hotelPrice": 2500,
     "galleryPrice": 2000,
-    "image": "15.webp"
+    "image": "15.webp",
+    "promotionPrice": 1700,
+    "promotionDiscount": 15
   },
   {
     "id": 16,
@@ -157,7 +173,9 @@
     "year": "2022",
     "hotelPrice": 1800,
     "galleryPrice": 1440,
-    "image": "16.webp"
+    "image": "16.webp",
+    "promotionPrice": 1150,
+    "promotionDiscount": 20
   },
   {
     "id": 17,
@@ -177,7 +195,9 @@
     "year": "2021",
     "hotelPrice": 3000,
     "galleryPrice": 2400,
-    "image": "18.webp"
+    "image": "18.webp",
+    "promotionPrice": 2040,
+    "promotionDiscount": 15
   },
   {
     "id": 19,
@@ -197,7 +217,9 @@
     "year": "2020",
     "hotelPrice": 1500,
     "galleryPrice": 1200,
-    "image": "20.webp"
+    "image": "20.webp",
+    "promotionPrice": 960,
+    "promotionDiscount": 20
   },
   {
     "id": 21,
@@ -207,7 +229,9 @@
     "year": "2019",
     "hotelPrice": 1500,
     "galleryPrice": 1200,
-    "image": "21.webp"
+    "image": "21.webp",
+    "promotionPrice": 1020,
+    "promotionDiscount": 15
   },
   {
     "id": 22,
@@ -217,7 +241,9 @@
     "year": "2021",
     "hotelPrice": 1500,
     "galleryPrice": 1200,
-    "image": "22.webp"
+    "image": "22.webp",
+    "promotionPrice": 1020,
+    "promotionDiscount": 15
   },
   {
     "id": 23,
@@ -227,7 +253,9 @@
     "year": "2022",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "23.webp"
+    "image": "23.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 24,
@@ -237,7 +265,9 @@
     "year": "2023",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "24.webp"
+    "image": "24.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 25,
@@ -247,7 +277,9 @@
     "year": "2023",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "25.webp"
+    "image": "25.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 26,
@@ -257,7 +289,9 @@
     "year": "2023",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "26.webp"
+    "image": "26.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 27,
@@ -267,7 +301,9 @@
     "year": "2023",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "27.webp"
+    "image": "27.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 29,
@@ -277,7 +313,9 @@
     "year": "2021",
     "hotelPrice": 6000,
     "galleryPrice": 4800,
-    "image": "29.webp"
+    "image": "29.webp",
+    "promotionPrice": 4080,
+    "promotionDiscount": 15
   },
   {
     "id": 30,
@@ -287,7 +325,9 @@
     "year": "2023",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "30.webp"
+    "image": "30.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 31,
@@ -297,7 +337,9 @@
     "year": "2023",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "31.webp"
+    "image": "31.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 32,
@@ -307,7 +349,9 @@
     "year": "2023",
     "hotelPrice": 550,
     "galleryPrice": 440,
-    "image": "32.webp"
+    "image": "32.webp",
+    "promotionPrice": 330,
+    "promotionDiscount": 25
   },
   {
     "id": 33,
@@ -317,7 +361,9 @@
     "year": "2024",
     "hotelPrice": 3000,
     "galleryPrice": 2400,
-    "image": "33.webp"
+    "image": "33.webp",
+    "promotionPrice": 2040,
+    "promotionDiscount": 15
   },
   {
     "id": 34,
@@ -327,7 +373,9 @@
     "year": "2023",
     "hotelPrice": 600,
     "galleryPrice": 480,
-    "image": "34.webp"
+    "image": "34.webp",
+    "promotionPrice": 360,
+    "promotionDiscount": 25
   },
   {
     "id": 35,
@@ -347,7 +395,9 @@
     "year": "2023",
     "hotelPrice": 800,
     "galleryPrice": 640,
-    "image": "36.webp"
+    "image": "36.webp",
+    "promotionPrice": 510,
+    "promotionDiscount": 20
   },
   {
     "id": 37,
@@ -357,7 +407,9 @@
     "year": "2023",
     "hotelPrice": 600,
     "galleryPrice": 480,
-    "image": "37.webp"
+    "image": "37.webp",
+    "promotionPrice": 360,
+    "promotionDiscount": 25
   },
   {
     "id": 38,
@@ -367,7 +419,9 @@
     "year": "2023",
     "hotelPrice": 3000,
     "galleryPrice": 2400,
-    "image": "38.webp"
+    "image": "38.webp",
+    "promotionPrice": 2040,
+    "promotionDiscount": 15
   },
   {
     "id": 39,
@@ -377,7 +431,9 @@
     "year": "2023",
     "hotelPrice": 2500,
     "galleryPrice": 2000,
-    "image": "39.webp"
+    "image": "39.webp",
+    "promotionPrice": 1700,
+    "promotionDiscount": 15
   },
   {
     "id": 40,
@@ -387,7 +443,9 @@
     "year": "2023",
     "hotelPrice": 600,
     "galleryPrice": 480,
-    "image": "40.webp"
+    "image": "40.webp",
+    "promotionPrice": 360,
+    "promotionDiscount": 25
   },
   {
     "id": 41,
@@ -397,17 +455,21 @@
     "year": "2023",
     "hotelPrice": 600,
     "galleryPrice": 480,
-    "image": "41.webp"
+    "image": "41.webp",
+    "promotionPrice": 360,
+    "promotionDiscount": 25
   },
   {
-  "id": 42,
-  "title": "Chrom I",
-  "technique": "Öl und Acryl auf Leinwand",
-  "dimensions": "100 × 120",
-  "year": "2024",
-  "hotelPrice": 2000,
-  "galleryPrice": 2000,
-  "image": "chrom-1.webp"
+    "id": 42,
+    "title": "Chrom I",
+    "technique": "Öl und Acryl auf Leinwand",
+    "dimensions": "100 × 120",
+    "year": "2024",
+    "hotelPrice": 2000,
+    "galleryPrice": 2000,
+    "image": "chrom-1.webp",
+    "promotionPrice": 1700,
+    "promotionDiscount": 15
   },
   {
     "id": 43,
@@ -417,7 +479,9 @@
     "year": "2020",
     "hotelPrice": 2400,
     "galleryPrice": 1920,
-    "image": "43.webp"
+    "image": "43.webp",
+    "promotionPrice": 1630,
+    "promotionDiscount": 15
   },
   {
     "id": 44,
@@ -427,7 +491,9 @@
     "year": "2017",
     "hotelPrice": 1000,
     "galleryPrice": 800,
-    "image": "44.webp"
+    "image": "44.webp",
+    "promotionPrice": 640,
+    "promotionDiscount": 20
   },
   {
     "id": 45,
@@ -437,7 +503,9 @@
     "year": "2019",
     "hotelPrice": 2400,
     "galleryPrice": 1920,
-    "image": "45.webp"
+    "image": "45.webp",
+    "promotionPrice": 1630,
+    "promotionDiscount": 15
   },
   {
     "id": 47,
@@ -447,7 +515,9 @@
     "year": "2024",
     "hotelPrice": 3200,
     "galleryPrice": 2560,
-    "image": "47.webp"
+    "image": "47.webp",
+    "promotionPrice": 2180,
+    "promotionDiscount": 15
   },
   {
     "id": 48,
@@ -457,7 +527,9 @@
     "year": "2024",
     "hotelPrice": 6500,
     "galleryPrice": 5200,
-    "image": "48.webp"
+    "image": "48.webp",
+    "promotionPrice": 4420,
+    "promotionDiscount": 15
   },
   {
     "id": 49,
@@ -467,7 +539,9 @@
     "year": "2024",
     "hotelPrice": 2400,
     "galleryPrice": 1920,
-    "image": "49.webp"
+    "image": "49.webp",
+    "promotionPrice": 1630,
+    "promotionDiscount": 15
   },
   {
     "id": 50,
@@ -477,7 +551,9 @@
     "year": "2024",
     "hotelPrice": 4700,
     "galleryPrice": 3760,
-    "image": "50.webp"
+    "image": "50.webp",
+    "promotionPrice": 3190,
+    "promotionDiscount": 15
   },
   {
     "id": 51,
@@ -487,7 +563,9 @@
     "year": "2024",
     "hotelPrice": 3000,
     "galleryPrice": 2400,
-    "image": "51.webp"
+    "image": "51.webp",
+    "promotionPrice": 2040,
+    "promotionDiscount": 15
   },
   {
     "id": 52,
@@ -497,7 +575,9 @@
     "year": "2026",
     "hotelPrice": 1500,
     "galleryPrice": 1200,
-    "image": "52.webp"
+    "image": "52.webp",
+    "promotionPrice": 1020,
+    "promotionDiscount": 15
   },
   {
     "id": 53,
@@ -507,7 +587,9 @@
     "year": "2026",
     "hotelPrice": 1500,
     "galleryPrice": 1200,
-    "image": "53.webp"
+    "image": "53.webp",
+    "promotionPrice": 1020,
+    "promotionDiscount": 15
   },
   {
     "id": 54,
@@ -517,7 +599,9 @@
     "year": "2026",
     "hotelPrice": 3800,
     "galleryPrice": 3040,
-    "image": "54.webp"
+    "image": "54.webp",
+    "promotionPrice": 2580,
+    "promotionDiscount": 15
   },
   {
     "id": 55,
@@ -527,7 +611,9 @@
     "year": "2026",
     "hotelPrice": 1200,
     "galleryPrice": 960,
-    "image": "55.webp"
+    "image": "55.webp",
+    "promotionPrice": 770,
+    "promotionDiscount": 20
   },
   {
     "id": 56,
@@ -547,8 +633,11 @@
     "year": "2026",
     "hotelPrice": 600,
     "galleryPrice": 480,
-    "image": "57.webp"
-},  {
+    "image": "57.webp",
+    "promotionPrice": 360,
+    "promotionDiscount": 25
+  },
+  {
     "id": 58,
     "title": "Chrom II",
     "technique": "Öl und Acryl auf Leinwand",
@@ -556,7 +645,9 @@
     "year": "2024",
     "hotelPrice": 2000,
     "galleryPrice": 2000,
-    "image": "chrom-2.webp"
+    "image": "chrom-2.webp",
+    "promotionPrice": 1700,
+    "promotionDiscount": 15
   },
   {
     "id": 59,
@@ -566,7 +657,9 @@
     "year": "2024",
     "hotelPrice": 800,
     "galleryPrice": 800,
-    "image": "stille-eleganz.webp"
+    "image": "stille-eleganz.webp",
+    "promotionPrice": 640,
+    "promotionDiscount": 20
   },
   {
     "id": 60,
@@ -576,7 +669,9 @@
     "year": "2026",
     "hotelPrice": 450,
     "galleryPrice": 450,
-    "image": "granatapfel.webp"
+    "image": "granatapfel.webp",
+    "promotionPrice": 340,
+    "promotionDiscount": 25
   },
   {
     "id": 61,
