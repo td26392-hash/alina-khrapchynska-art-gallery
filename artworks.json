@@ -19,7 +19,9 @@
     "year": "2022",
     "hotelPrice": 800,
     "galleryPrice": 640,
-    "image": "02.webp"
+    "image": "02.webp",
+    "promotionPrice": 510,
+    "promotionDiscount": 20
   },
   {
     "id": 3,
@@ -41,7 +43,9 @@
     "year": "2023",
     "hotelPrice": 2000,
     "galleryPrice": 1600,
-    "image": "04.webp"
+    "image": "04.webp",
+    "promotionPrice": 1280,
+    "promotionDiscount": 20
   },
   {
     "id": 5,
@@ -87,7 +91,9 @@
     "year": "2022",
     "hotelPrice": 2200,
     "galleryPrice": 1760,
-    "image": "08.webp"
+    "image": "08.webp",
+    "promotionPrice": 1410,
+    "promotionDiscount": 20
   },
   {
     "id": 9,
@@ -97,7 +103,9 @@
     "year": "2022",
     "hotelPrice": 2000,
     "galleryPrice": 1600,
-    "image": "09.webp"
+    "image": "09.webp",
+    "promotionPrice": 1280,
+    "promotionDiscount": 20
   },
   {
     "id": 10,
@@ -107,7 +115,9 @@
     "year": "2022",
     "hotelPrice": 2000,
     "galleryPrice": 1600,
-    "image": "10.webp"
+    "image": "10.webp",
+    "promotionPrice": 1280,
+    "promotionDiscount": 20
   },
   {
     "id": 11,
@@ -117,7 +127,9 @@
     "year": "2026",
     "hotelPrice": 800,
     "galleryPrice": 640,
-    "image": "11.webp"
+    "image": "11.webp",
+    "promotionPrice": 510,
+    "promotionDiscount": 20
   },
   {
     "id": 12,
@@ -151,7 +163,9 @@
     "year": "2022",
     "hotelPrice": 1800,
     "galleryPrice": 1440,
-    "image": "14.webp"
+    "image": "14.webp",
+    "promotionPrice": 1152,
+    "promotionDiscount": 20
   },
   {
     "id": 15,
@@ -185,7 +199,9 @@
     "year": "2021",
     "hotelPrice": 2200,
     "galleryPrice": 1760,
-    "image": "17.webp"
+    "image": "17.webp",
+    "promotionPrice": 1410,
+    "promotionDiscount": 20
   },
   {
     "id": 18,
@@ -207,7 +223,9 @@
     "year": "2020",
     "hotelPrice": 2000,
     "galleryPrice": 1600,
-    "image": "19.webp"
+    "image": "19.webp",
+    "promotionPrice": 1280,
+    "promotionDiscount": 20
   },
   {
     "id": 20,
@@ -385,7 +403,9 @@
     "year": "2023",
     "hotelPrice": 800,
     "galleryPrice": 640,
-    "image": "35.webp"
+    "image": "35.webp",
+    "promotionPrice": 510,
+    "promotionDiscount": 20
   },
   {
     "id": 36,
@@ -623,7 +643,9 @@
     "year": "2026",
     "hotelPrice": 800,
     "galleryPrice": 640,
-    "image": "56.webp"
+    "image": "56.webp",
+    "promotionPrice": 510,
+    "promotionDiscount": 20
   },
   {
     "id": 57,
@@ -681,6 +703,8 @@
     "year": "2024",
     "hotelPrice": 1700,
     "galleryPrice": 1700,
-    "image": "koi-teich.webp"
+    "image": "koi-teich.webp",
+    "promotionPrice": 1360,
+    "promotionDiscount": 20
   }
 ]
